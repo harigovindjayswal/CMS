@@ -184,7 +184,7 @@ using (var scope = app.Services.CreateScope())
 
     var appDb = services.GetRequiredService<CmsContext>();
     await appDb.Database.MigrateAsync();
-
+    
     await SeedRoles(services);
 }
 app.Run();
